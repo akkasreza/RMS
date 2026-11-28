@@ -1,0 +1,635 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8439
+>>
+stream
+0.200025 w
+0 G
+0.06 0.32 0.2 rg
+0. 841.8899999999999864 595.2799999999999727 -74. re
+f
+0.71 0.54 0.12 rg
+0. 767.8899999999999864 595.2799999999999727 -3. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+1. g
+44. 807.8899999999999864 Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — FINAL VERIFICATION REPORT) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+1. g
+44. 787.8899999999999864 Td
+(Executed Build, Design Parity, Security, API, and ZIP Package Audit Summary) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 741.8899999999999864 Td
+(1. Audit Scope & Root Causes Repaired) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 725.8899999999999864 Td
+(- Note on Input ZIPs: No external ZIP-1 file was attached in the chat message; the audit and fixes were performed) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 712.3899999999999864 Td
+(directly against the active RMS workspace, preserving 100% of existing RMS branding, UI design, and all 20 modules.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 695.8899999999999864 Td
+(- Root Cause 1 \(Preview vs Production Asset Parity\): AuthScreen hero image was converted from a raw /src/assets/...) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 682.3899999999999864 Td
+(string to a Vite ES module import so Vite hashes and emits rms_enterprise_hero_1795839662266-*.jpg identically in Dev) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 668.8899999999999864 Td
+(Preview, Local Production Build, and Vercel.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 652.3899999999999864 Td
+(- Root Cause 2 \(Vercel npm ERESOLVE Failure\): Removed conflicting esbuild@^0.25.0 pin incompatible with Vite 8.4) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 638.8899999999999864 Td
+(peerOptional range, and separated native better-sqlite3 into RMS-BACKEND-PRODUCTION.zip so) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 625.3899999999999864 Td
+(RMS-VERCEL-READY.zip installs cleanly via npm ci on Vercel.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 608.8899999999999864 Td
+(- Root Cause 3 \(Vercel API & SPA Deep-Link Routing\): Added VITE_API_BASE_URL support in src/lib/api.ts,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 595.3899999999999864 Td
+(env-configurable CORS_ALLOWED_ORIGINS in server.ts, SPA URL path synchronization in src/App.tsx, React Error) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 581.8899999999999864 Td
+(Boundary in src/main.tsx, and vercel.json SPA rewrites.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 565.3899999999999864 Td
+(- Root Cause 4 \(Vite 8 Native Config Warning\): Replaced __dirname with import.meta.dirname in vite.config.ts.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 538.8899999999999864 Td
+(2. Executed Verification Results \(100% Passed\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 522.8899999999999864 Td
+([PASS] Root workspace npm install --package-lock-only: 0 ERESOLVE conflicts.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 506.3899999999999864 Td
+([PASS] Root workspace npm run typecheck & npm run lint \(tsc --noEmit\): 0 errors.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 489.8899999999999864 Td
+([PASS] Root workspace npm test \(node --test tests/rms.test.mjs\): 6/6 tests passed.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 473.3899999999999864 Td
+([PASS] Root workspace npm run build \(vite build\): Succeeded in 1.77s \(dist/index.html + Tailwind CSS + bundled hero) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 459.8899999999999864 Td
+(JPG\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 443.3899999999999864 Td
+([PASS] Dependency security audit \(bun audit\): 0 vulnerabilities across 367 packages.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 426.8899999999999864 Td
+([PASS] Shared Web + Android + RBAC + Monitoring E2E Suite: 17/17 tests passed against isolated live Express +) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 413.3899999999999864 Td
+(SQLite server.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 396.8899999999999864 Td
+([PASS] ZIP Integrity Check \(unzip -tq\): RMS-VERCEL-READY.zip, RMS-BACKEND-PRODUCTION.zip, and) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 383.3899999999999864 Td
+(RMS-ANDROID-STUDIO-PROJECT.zip all verified with 0 errors.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 366.8899999999999864 Td
+([PASS] Clean Extraction Test of RMS-VERCEL-READY.zip \(/tmp/verify-vercel-extract\): Confirmed direct project root \(no) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 353.3899999999999864 Td
+(nested folder\), clean npm ci \(159 packages in 11s\), npm run typecheck \(0 errors\), npm run lint \(0 errors\), npm test \(6/6) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 339.8899999999999864 Td
+(passed\), npm run build \(1.53s\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 323.3899999999999864 Td
+([PASS] Live Production Preview Parity Test \(vite preview on port 4175\): HTTP 200 on /, verified RMS title, Google Fonts) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 309.8899999999999864 Td
+(\(Plus Jakarta Sans, DM Sans, Hind Siliguri, Noto Naskh Arabic\), bundled Tailwind CSS v4 stylesheet \(200 OK\), and) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 296.3899999999999864 Td
+(bundled hero artwork \(200 OK\).) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 269.8899999999999864 Td
+(3. Delivered Files Inventory) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 253.8899999999999864 Td
+(- deliverables/RMS-VERCEL-READY.zip \(GitHub & Vercel-ready Web Application\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 237.3899999999999864 Td
+(- deliverables/RMS-BACKEND-PRODUCTION.zip \(Standalone Production Express + SQLite/Postgres Backend\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 220.8899999999999864 Td
+(- deliverables/RMS-ANDROID-STUDIO-PROJECT.zip \(Separate Native Kotlin + Compose Android Studio Project\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 204.3899999999999864 Td
+(- deliverables/RMS-VERCEL-GITHUB-GUIDE.pdf \(GitHub & Vercel Deployment Guide\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 187.8899999999999864 Td
+(- deliverables/RMS-FINAL-VERIFICATION.pdf \(This Verification Report\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 171.3899999999999864 Td
+(- deliverables/special-config/: vercel.json, package.json, package-lock.json, .env.example, .gitignore, README.md) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 144.8899999999999864 Td
+(4. Remaining External Actions \(Not Executed in Sandbox\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 128.8899999999999864 Td
+(- GitHub push and Vercel cloud publishing require your personal GitHub and Vercel account credentials and were not) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 115.3899999999999864 Td
+(executed remotely from this sandbox.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 98.8899999999999864 Td
+(- Live Backend hosting \(Render/Railway/Cloud Run/VPS\) and setting VITE_API_BASE_URL +) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 85.3899999999999864 Td
+(CORS_ALLOWED_ORIGINS + RMS_ENCRYPTION_KEY + GEMINI_API_KEY must be completed in your hosting) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 71.8899999999999864 Td
+(consoles.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 55.3899999999999864 Td
+(- Native Android APK compilation \(RMS-ANDROID.apk\) requires Android Studio with JDK 17 and Android SDK 35 \(not) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+44. 22. Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — REZA HR DEPARTMENT) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+499.2799999999999727 22. Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 808
+>>
+stream
+0.200025 w
+0 G
+0.06 0.32 0.2 rg
+0. 841.8899999999999864 595.2799999999999727 -74. re
+f
+0.71 0.54 0.12 rg
+0. 767.8899999999999864 595.2799999999999727 -3. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+1. g
+44. 807.8899999999999864 Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — FINAL VERIFICATION REPORT) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+1. g
+44. 787.8899999999999864 Td
+(Executed Build, Design Parity, Security, API, and ZIP Package Audit Summary) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 741.8899999999999864 Td
+(installed in this Node.js container\).) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+44. 22. Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — REZA HR DEPARTMENT) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+499.2799999999999727 22. Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261128145426-00'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000009639 00000 n 
+0000011464 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008643 00000 n 
+0000008780 00000 n 
+0000009702 00000 n 
+0000009827 00000 n 
+0000009957 00000 n 
+0000010090 00000 n 
+0000010228 00000 n 
+0000010352 00000 n 
+0000010481 00000 n 
+0000010613 00000 n 
+0000010749 00000 n 
+0000010877 00000 n 
+0000011004 00000 n 
+0000011133 00000 n 
+0000011266 00000 n 
+0000011368 00000 n 
+0000011714 00000 n 
+0000011800 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <BCF3699EA2D5EB9DFE98B0E6ADAD750C> <BCF3699EA2D5EB9DFE98B0E6ADAD750C> ]
+>>
+startxref
+11904
+%%EOF

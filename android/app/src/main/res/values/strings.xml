@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REZA MANAGEMENT SYSTEM</string>
+    <string name="short_name">RMS</string>
+    <string name="hr_dept">REZA HR DEPARTMENT</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_leave">Leave</string>
+    <string name="nav_operations">Operations</string>
+    <string name="nav_more">More</string>
+    <string name="sign_in">Sign In</string>
+    <string name="logout">Secure Logout</string>
+</resources>

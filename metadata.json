@@ -1,0 +1,9 @@
+{
+  "name": "REZA MANAGEMENT SYSTEM (RMS)",
+  "description": "Enterprise-level integrated HR, organizational structure, attendance, leave, payroll, activities, Qafila, Ijtima, reporting, and AI analytics management platform.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

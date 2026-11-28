@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رضا مینجمنٹ سسٹم</string>
+    <string name="short_name">RMS</string>
+    <string name="hr_dept">رضا ایچ آر ڈیپارٹمنٹ</string>
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_attendance">حاضری</string>
+    <string name="nav_leave">چھٹی</string>
+    <string name="nav_operations">سرگرمیاں</string>
+    <string name="nav_more">مزید</string>
+    <string name="sign_in">سائن ان کریں</string>
+    <string name="logout">محفوظ لاگ آؤٹ</string>
+</resources>

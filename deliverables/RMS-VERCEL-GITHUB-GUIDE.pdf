@@ -1,0 +1,670 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 7267
+>>
+stream
+0.200025 w
+0 G
+0.06 0.32 0.2 rg
+0. 841.8899999999999864 595.2799999999999727 -74. re
+f
+0.71 0.54 0.12 rg
+0. 767.8899999999999864 595.2799999999999727 -3. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+1. g
+44. 807.8899999999999864 Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — GITHUB & VERCEL GUIDE) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+1. g
+44. 787.8899999999999864 Td
+(Complete Production Deployment Guide for Web \(Vercel\), Shared Backend, and Native Android) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 741.8899999999999864 Td
+(1. Deliverable Package Architecture) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 725.8899999999999864 Td
+(- RMS-VERCEL-READY.zip: Standalone Vite + React 19 + TypeScript + Tailwind CSS v4 frontend optimized for GitHub) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 712.3899999999999864 Td
+(and Vercel \(zero native C++ addons, verified package-lock.json, vercel.json SPA rewrites, unified RMS design\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 695.8899999999999864 Td
+(- RMS-BACKEND-PRODUCTION.zip: Standalone Express + SQLite/PostgreSQL + Gemini AI + RBAC + CORS backend) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 682.3899999999999864 Td
+(with Dockerfile and Prisma schema.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 665.8899999999999864 Td
+(- RMS-ANDROID-STUDIO-PROJECT.zip: Separate Native Kotlin + Jetpack Compose Android Studio project \(never) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 652.3899999999999864 Td
+(mixed into the Web ZIP\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 635.8899999999999864 Td
+(- Special Config Files \(deliverables/special-config/\): vercel.json, package.json, package-lock.json, .env.example,) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 622.3899999999999864 Td
+(.gitignore, README.md.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 595.8899999999999864 Td
+(2. Step-by-Step: Upload RMS-VERCEL-READY.zip to GitHub) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 579.8899999999999864 Td
+(Step 1: Unzip RMS-VERCEL-READY.zip into a clean local folder \(the project root files package.json and vercel.json are) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 566.3899999999999864 Td
+(directly at the extracted root with no nested parent directory\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 549.8899999999999864 Td
+(Step 2: Create a new private or public repository on GitHub \(e.g., reza-management-system-web\) WITHOUT adding a) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 536.3899999999999864 Td
+(README or .gitignore on GitHub.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 519.8899999999999864 Td
+(Step 3: Initialize and push from the extracted folder:) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 503.3899999999999864 Td
+(   git init && git add . && git commit -m "Initial RMS Vercel-ready release") Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 486.8899999999999864 Td
+(   git branch -M main && git remote add origin https://github.com/<your-user>/reza-management-system-web.git) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 470.3899999999999864 Td
+(   git push -u origin main) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 453.8899999999999864 Td
+(Security Note: .gitignore automatically blocks .env secrets, node_modules, and dist from being uploaded.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 427.3899999999999864 Td
+(3. Step-by-Step: Import & Publish on Vercel) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 411.3899999999999864 Td
+(Step 1: Log in to https://vercel.com and click Add New -> Project -> Import your GitHub repository.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 394.8899999999999864 Td
+(Step 2: Confirm Vercel reads vercel.json settings automatically:) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 378.3899999999999864 Td
+(   - Framework Preset: Vite) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 361.8899999999999864 Td
+(   - Install Command: npm install) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 345.3899999999999864 Td
+(   - Build Command: npm run build) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 328.8899999999999864 Td
+(   - Output Directory: dist) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 312.3899999999999864 Td
+(Step 3: Under Environment Variables, add:) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 295.8899999999999864 Td
+(   - Key: VITE_API_BASE_URL) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 279.3899999999999864 Td
+(   - Value: https://<your-hosted-rms-backend-domain>/api) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 262.8899999999999864 Td
+(Step 4: Click Deploy. Deep links \(/employees, /attendance, /leave, /admin\) are rewritten to /index.html cleanly via) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 249.3899999999999864 Td
+(vercel.json.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 222.8899999999999864 Td
+(4. Step-by-Step: Deploy Shared Backend \(RMS-BACKEND-PRODUCTION.zip\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 206.8899999999999864 Td
+(Because Vercel serves the static SPA frontend, deploy RMS-BACKEND-PRODUCTION.zip to a persistent Node.js 20+) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 193.3899999999999864 Td
+(host \(Render, Railway, Fly.io, Google Cloud Run, or VPS/Docker\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 176.8899999999999864 Td
+(Required Environment Variables on Backend:) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 160.3899999999999864 Td
+(   - PORT=3000) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 143.8899999999999864 Td
+(   - CORS_ALLOWED_ORIGINS=https://<your-project>.vercel.app) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 127.3899999999999864 Td
+(   - RMS_ENCRYPTION_KEY=<strong-32-plus-character-secret>) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 110.8899999999999864 Td
+(   - GEMINI_API_KEY=<your-gemini-api-key> \(optional, server-side only for AI Assistant\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 94.3899999999999864 Td
+(   - POSTGRES_URL=<postgres-connection-url> \(optional when migrating from SQLite to managed PostgreSQL\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 77.8899999999999864 Td
+(Verify backend health at GET https://<your-backend-domain>/api/health \(returns status ok\).) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+44. 22. Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — REZA HR DEPARTMENT) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+499.2799999999999727 22. Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 2079
+>>
+stream
+0.200025 w
+0 G
+0.06 0.32 0.2 rg
+0. 841.8899999999999864 595.2799999999999727 -74. re
+f
+0.71 0.54 0.12 rg
+0. 767.8899999999999864 595.2799999999999727 -3. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+1. g
+44. 807.8899999999999864 Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — GITHUB & VERCEL GUIDE) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+1. g
+44. 787.8899999999999864 Td
+(Complete Production Deployment Guide for Web \(Vercel\), Shared Backend, and Native Android) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.161 0.259 rg
+44. 741.8899999999999864 Td
+(5. Post-Deployment Checklist) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 725.8899999999999864 Td
+(1. Visit your Vercel production URL and verify the RMS branding, emerald/navy theme, and hero atrium render identically) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 712.3899999999999864 Td
+(to Preview.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 695.8899999999999864 Td
+(2. Complete the one-time Super Admin first-run setup with a strong password and enable TOTP 2FA under Profile &) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 682.3899999999999864 Td
+(Security.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 665.8899999999999864 Td
+(3. Configure your organization name, logo, and budget alert thresholds in Super Admin -> Branding & System and Usage) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 652.3899999999999864 Td
+(& Alerts.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 635.8899999999999864 Td
+(4. Point the Native Android app \(RMS-ANDROID-STUDIO-PROJECT.zip\) to the exact same backend URL) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.176 0.216 0.282 rg
+44. 622.3899999999999864 Td
+(\(https://<your-backend-domain>/api/\).) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+44. 22. Td
+(REZA MANAGEMENT SYSTEM \(RMS\) — REZA HR DEPARTMENT) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.471 0.51 0.569 rg
+499.2799999999999727 22. Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261128145426-00'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000009739 00000 n 
+0000011564 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000007471 00000 n 
+0000007608 00000 n 
+0000009802 00000 n 
+0000009927 00000 n 
+0000010057 00000 n 
+0000010190 00000 n 
+0000010328 00000 n 
+0000010452 00000 n 
+0000010581 00000 n 
+0000010713 00000 n 
+0000010849 00000 n 
+0000010977 00000 n 
+0000011104 00000 n 
+0000011233 00000 n 
+0000011366 00000 n 
+0000011468 00000 n 
+0000011814 00000 n 
+0000011900 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <77791E4F80ED195BA0E1318FED0B51F3> <77791E4F80ED195BA0E1318FED0B51F3> ]
+>>
+startxref
+12004
+%%EOF

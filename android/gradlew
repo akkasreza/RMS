@@ -1,0 +1,21 @@
+#!/bin/sh
+# Gradle wrapper launcher for REZA MANAGEMENT SYSTEM (RMS) Android Project
+APP_HOME="$(cd "$(dirname "$0")" && pwd -P)"
+CLASSPATH="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+
+if [ ! -f "$CLASSPATH" ]; then
+  echo "gradle-wrapper.jar not found yet."
+  echo "Open this folder in Android Studio (which auto-initializes Gradle 8.10.2) or run: gradle wrapper --gradle-version 8.10.2"
+  exit 1
+fi
+
+if [ -n "$JAVA_HOME" ]; then
+  JAVACMD="$JAVA_HOME/bin/java"
+else
+  JAVACMD="java"
+fi
+
+exec "$JAVACMD" -Xmx64m -Xms64m \
+  "-Dorg.gradle.appname=gradlew" \
+  -classpath "$CLASSPATH" \
+  org.gradle.wrapper.GradleWrapperMain "$@"

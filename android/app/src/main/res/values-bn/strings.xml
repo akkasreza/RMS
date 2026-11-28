@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">রেজা ম্যানেজমেন্ট সিস্টেম</string>
+    <string name="short_name">RMS</string>
+    <string name="hr_dept">রেজা এইচআর ডিপার্টমেন্ট</string>
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_attendance">হাজিরা</string>
+    <string name="nav_leave">ছুটি</string>
+    <string name="nav_operations">কার্যক্রম</string>
+    <string name="nav_more">আরও</string>
+    <string name="sign_in">লগইন করুন</string>
+    <string name="logout">নিরাপদ লগআউট</string>
+</resources>

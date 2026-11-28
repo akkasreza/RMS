@@ -1,0 +1,7 @@
+# Copy this file to local.properties and set your local Android SDK path.
+# Android Studio generates local.properties automatically on first project open.
+sdk.dir=/path/to/your/Android/Sdk
+
+# Optional: override the default shared RMS Backend URL for local emulator testing:
+# Emulator pointing to localhost:3000 -> http://10.0.2.2:3000/api/
+# RMS_DEFAULT_API_BASE_URL=http://10.0.2.2:3000/api/
